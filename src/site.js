@@ -1,0 +1,32 @@
+// Site-wide settings. Change the name here and it updates everywhere.
+export { SITE_NAME } from "./pageMeta.js";
+
+// The site's public address, with no slash at the end. Set it in the .env file (VITE_SITE_URL).
+export const SITE_URL = (import.meta.env.VITE_SITE_URL || "").replace(/\/$/, "");
+export const SITE_TAGLINE =
+  "Free, practical guidance so that people with disabilities in the United States and Canada can work and earn a living.";
+
+// Main menu (the logo links to the home page).
+export const NAV_LINKS = [
+  { to: "/ways-to-earn", label: "Ways to earn" },
+  { to: "/get-started", label: "Get started" },
+  { to: "/rights", label: "Your rights" },
+  { to: "/benefits", label: "Benefits & work" },
+  { to: "/tools", label: "Tools" },
+  { to: "/resources", label: "Resources" },
+];
+
+// The main goal of the site: get people to book a free call.
+export const BOOK_LINK = { to: "/book", label: "Book a free call" };
+
+// Booking requests (JSON POST): method, day, time, name, email, phone, timeZone.
+// Leave empty until you have one (for example a Formspree form): nothing is sent.
+export const BOOKING_ENDPOINT = "";
+
+// Optional: a Calendly or Cal.com booking link, e.g. "https://calendly.com/your-team/free-call".
+// When set, the Book page shows that live calendar instead of the request form.
+export const SCHEDULING_URL = "https://calendly.com/techsolutionsx7419/30min";
+
+// Email for people who can't use the booking calendar, and for accessibility feedback.
+// REPLACE this placeholder with your real address before launch.
+export const CONTACT_EMAIL = "hello@example.org";
