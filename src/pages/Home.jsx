@@ -7,6 +7,7 @@ import {
 import { usePageTitle } from "../hooks/usePageTitle.js";
 import CountUp from "../components/CountUp.jsx";
 import ReadAloud from "../components/ReadAloud.jsx";
+import AdVideo, { VIDEO } from "../components/AdVideo.jsx";
 
 const TRUST = [
   { icon: Sparkles, text: "Free to use, no sign-up needed" },
@@ -73,6 +74,18 @@ function MarqueePause() {
   );
 }
 
+// Scroll to the video and put keyboard focus on its play button.
+function watchVideo(e) {
+  const section = document.getElementById("watch");
+  if (!section) return;
+  e.preventDefault();
+  const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    && document.documentElement.dataset.motion !== "off";
+  section.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "center" });
+  const target = document.getElementById("watch-video") || section.querySelector("video");
+  target?.focus({ preventScroll: true });
+}
+
 export default function Home() {
   usePageTitle();
   return (
@@ -92,6 +105,10 @@ export default function Home() {
               <Link className="btn btn-primary btn-lg" to="/book"><CalendarCheck size={19} aria-hidden="true" /> Book a free call</Link>
               <Link className="btn btn-secondary btn-lg" to="/get-started">Start with 5 simple steps</Link>
             </div>
+            <a className="hero-watch" href="#watch" onClick={watchVideo}>
+              <span className="hero-watch-icon" aria-hidden="true"><Play size={15} fill="currentColor" /></span>
+              Watch how it works <span className="hero-watch-time">({VIDEO.duration})</span>
+            </a>
             <ul className="microcopy" aria-label="Key facts">
               <li><Check size={16} aria-hidden="true" /> Free 30-minute call</li>
               <li><Check size={16} aria-hidden="true" /> Video, phone or text</li>
@@ -136,6 +153,18 @@ export default function Home() {
           </ul>
         </div>
       </div>
+
+      {/* Promo video */}
+      <section className="section video-section" id="watch" aria-labelledby="video-title">
+        <div className="container">
+          <div className="section-head center" data-reveal>
+            <Eyebrow>Watch in 90 seconds</Eyebrow>
+            <h2 id="video-title">See how EarnAbility works</h2>
+            <p>From your first free call to your first paycheck: what we do, and why it costs you nothing.</p>
+          </div>
+          <div data-reveal><AdVideo /></div>
+        </div>
+      </section>
 
       {/* Mission */}
       <section className="section" aria-labelledby="mission-title">
