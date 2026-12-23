@@ -106,14 +106,14 @@ Press **Accessibility** at the top of any page (also linked in the footer and at
 | Listen to this page | Blind, low vision, low literacy, cognitive | `src/components/ReadAloud.jsx` (browser's built-in voice) |
 
 Settings are saved in `localStorage` (`ea-a11y`) and applied by the script in `index.html` before the page draws.
-Other ways to book (for people who can't use Calendly) use `CONTACT_EMAIL` in `src/site.js`: **replace the
-placeholder `hello@example.org` before launch.**
+Other ways to book (for people who can't use Calendly) use `CONTACT_EMAIL` in `src/site.js`
+(`support@earnabilityfund.org`). It also appears in the footer and on the Accessibility page.
 
 ## Metadata (search engines and social sharing)
 
 | What | Where |
 |---|---|
-| Site address | `.env` → `VITE_SITE_URL`. Copy `.env.example` to `.env` and **replace `https://www.example.org` with your real domain before publishing** (`.env` is not committed to git) |
+| Site address | `.env` → `VITE_SITE_URL`. Set to `https://www.earnabilityfund.org` in `.env.example` and as the build fallback in `vite.config.js`. On Vercel, also set it under Settings → Environment Variables |
 | Page titles and descriptions | `src/pageMeta.js` (one entry per page; also feeds the sitemap) |
 | Default tags, social cards, organization details (schema.org JSON-LD) | `index.html` |
 | Per-page title, description, canonical link and share tags while browsing | `src/hooks/usePageTitle.js` |

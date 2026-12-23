@@ -29,4 +29,4 @@ export const SCHEDULING_URL = "https://calendly.com/techsolutionsx7419/30min";
 
 // Email for people who can't use the booking calendar, and for accessibility feedback.
 // REPLACE this placeholder with your real address before launch.
-export const CONTACT_EMAIL = "hello@example.org";
+export const CONTACT_EMAIL = "support@earnabilityfund.org";

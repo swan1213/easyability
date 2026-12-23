@@ -5,7 +5,7 @@ import { useDisplaySettings } from "../hooks/useDisplaySettings.js";
 import AccessibilityPanel, { SIZES } from "./AccessibilityPanel.jsx";
 import { useReveal } from "../hooks/useReveal.js";
 import { Swoosh } from "./LogoMark.jsx";
-import { BOOK_LINK, NAV_LINKS, SITE_NAME, SITE_TAGLINE } from "../site.js";
+import { BOOK_LINK, CONTACT_EMAIL, NAV_LINKS, SITE_NAME, SITE_TAGLINE } from "../site.js";
 
 
 export function Logo() {
@@ -125,6 +125,7 @@ function Footer() {
               <li><Link to="/book">Book a free call</Link></li>
               <li><Link to="/resources">Resources</Link></li>
               <li><Link to="/accessibility">Accessibility</Link></li>
+              <li><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></li>
             </ul>
           </nav>
         </div>

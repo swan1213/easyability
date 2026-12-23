@@ -32,7 +32,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "VITE_");
   // Without a .env file, fall back to the placeholder address so the build still works.
   // index.html reads VITE_SITE_URL too, so set it on process.env as well.
-  if (!env.VITE_SITE_URL) env.VITE_SITE_URL = process.env.VITE_SITE_URL = "https://www.example.org";
+  if (!env.VITE_SITE_URL) env.VITE_SITE_URL = process.env.VITE_SITE_URL = "https://www.earnabilityfund.org";
   return {
     plugins: [react(), seoFiles(env.VITE_SITE_URL || "")],
     // Fixed ports so this project doesn't clash with other apps on 5173.
