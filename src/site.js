@@ -25,7 +25,7 @@ export const BOOKING_ENDPOINT = "";
 
 // Optional: a Calendly or Cal.com booking link, e.g. "https://calendly.com/your-team/free-call".
 // When set, the Book page shows that live calendar instead of the request form.
-export const SCHEDULING_URL = "https://calendly.com/techsolutionsx7419/30min";
+export const SCHEDULING_URL = "https://calendly.com/earnabilityfund/30min";
 
 // Email for people who can't use the booking calendar, and for accessibility feedback.
 // REPLACE this placeholder with your real address before launch.
