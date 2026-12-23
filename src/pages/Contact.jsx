@@ -61,7 +61,18 @@ export default function Contact() {
       const res = await fetch(CONTACT_FORM_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify(values),
+        // Formspree: "_subject" sets the email subject; "email" becomes the reply-to address,
+        // so it is only sent when filled in (an empty one is rejected).
+        body: JSON.stringify({
+          _subject: `EarnAbility website: ${values.topic}`,
+          name: values.name.trim(),
+          ...(values.email.trim() && { email: values.email.trim() }),
+          ...(values.phone.trim() && { phone: values.phone.trim() }),
+          "reply by": values.reply,
+          topic: values.topic,
+          message: values.message.trim(),
+          ...(values.needs.trim() && { "what helps me communicate": values.needs.trim() }),
+        }),
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       setStatus("sent");

@@ -37,4 +37,4 @@ export const TEXT_NUMBER = "1-619-923-4494";
 
 // Contact form (JSON POST: name, email, phone, reply, topic, message, needs), for example a
 // Formspree form URL. Leave "" and the form opens the visitor's email app with the message filled in.
-export const CONTACT_FORM_ENDPOINT = "";
+export const CONTACT_FORM_ENDPOINT = "https://formspree.io/f/mqpbgnne";

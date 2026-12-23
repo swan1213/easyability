@@ -43,7 +43,7 @@ Aims for WCAG 2.2 AA: skip link, keyboard navigation, text-size and high-contras
 
 Every page passes an automated [axe](https://github.com/dequelabs/axe-core) scan (WCAG 2.0–2.2 A/AA and best practices) at desktop and phone widths (checked December 2026). Automated tools only find part of the problems, so testing with real people is still needed.
 
-**Contact form:** with `CONTACT_FORM_ENDPOINT` empty, pressing "Send message" opens the visitor's email app with the message filled in. To receive messages directly, create a free form (for example on [Formspree](https://formspree.io)) and paste its URL into `CONTACT_FORM_ENDPOINT`.
+**Contact form:** messages are sent through [Formspree](https://formspree.io) (`CONTACT_FORM_ENDPOINT` in `src/site.js`) and arrive by email. The free plan allows 50 messages a month. If `CONTACT_FORM_ENDPOINT` is empty, "Send message" opens the visitor's email app instead.
 
 **Phone and text:** fill in `PHONE_NUMBER` and `TEXT_NUMBER` in `src/site.js` when you have them; they then appear on the Contact page automatically.
 
