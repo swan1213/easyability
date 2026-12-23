@@ -3,8 +3,8 @@ import { Link } from "react-router-dom";
 import { ArrowRight, CalendarCheck, Captions, ChevronDown, FileText, Play, RotateCcw } from "lucide-react";
 
 export const VIDEO = {
-  src: "/movies/ads.mp4",
-  poster: "/movies/ads-poster.webp",
+  src: "/media/earnability-how-it-works.mp4",
+  poster: "/media/how-it-works-cover.webp",
   duration: "1:29",
   durationLabel: "1 minute 29 seconds",
 };
@@ -32,7 +32,7 @@ const spoken = (sec) => {
 };
 
 /** Click-to-play promo video: nothing downloads until the visitor presses play. */
-export default function AdVideo() {
+export default function ExplainerVideo() {
   const [started, setStarted] = useState(false);
   const [ended, setEnded] = useState(false);
   const [active, setActive] = useState(-1);
@@ -81,8 +81,8 @@ export default function AdVideo() {
   }, [started]);
 
   return (
-    <div className="ad-video">
-      <div className="ad-frame" ref={boxRef}>
+    <div className="explainer-video">
+      <div className="explainer-frame" ref={boxRef}>
         {started ? (
           <video
             ref={videoRef}
@@ -102,22 +102,22 @@ export default function AdVideo() {
             onEnded={() => { setEnded(true); setActive(-1); }}
           />
         ) : (
-          <button type="button" id="watch-video" className="ad-poster" onClick={play}
+          <button type="button" id="watch-video" className="explainer-poster" onClick={play}
             aria-label={`Play the EarnAbility video, ${VIDEO.durationLabel}, with on-screen captions`}>
             <img src={VIDEO.poster} width="1280" height="720" loading="lazy" decoding="async" alt="" />
-            <span className="ad-play" aria-hidden="true"><Play size={34} fill="currentColor" /></span>
-            <span className="ad-chips" aria-hidden="true">
-              <span className="ad-chip">{VIDEO.duration}</span>
-              <span className="ad-chip"><Captions size={15} /> Captions on screen</span>
+            <span className="explainer-play" aria-hidden="true"><Play size={34} fill="currentColor" /></span>
+            <span className="explainer-chips" aria-hidden="true">
+              <span className="explainer-chip">{VIDEO.duration}</span>
+              <span className="explainer-chip"><Captions size={15} /> Captions on screen</span>
             </span>
           </button>
         )}
 
         {ended && (
-          <div className="ad-end" role="region" aria-label="Video finished">
-            <p className="ad-end-title">Ready for your first step?</p>
-            <p className="ad-end-sub">A free 30-minute call by video, phone or text.</p>
-            <div className="ad-end-actions">
+          <div className="explainer-end" role="region" aria-label="Video finished">
+            <p className="explainer-end-title">Ready for your first step?</p>
+            <p className="explainer-end-sub">A free 30-minute call by video, phone or text.</p>
+            <div className="explainer-end-actions">
               <Link className="btn btn-primary btn-lg" to="/book"><CalendarCheck size={19} aria-hidden="true" /> Book a free call</Link>
               <button type="button" className="btn btn-light" onClick={play}><RotateCcw size={17} aria-hidden="true" /> Watch again</button>
             </div>
@@ -125,7 +125,7 @@ export default function AdVideo() {
         )}
       </div>
 
-      <details className="ad-transcript">
+      <details className="explainer-transcript">
         <summary>
           <span className="tx-badge" aria-hidden="true"><FileText size={20} /></span>
           <span className="tx-head">

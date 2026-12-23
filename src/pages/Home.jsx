@@ -7,7 +7,7 @@ import {
 import { usePageTitle } from "../hooks/usePageTitle.js";
 import CountUp from "../components/CountUp.jsx";
 import ReadAloud from "../components/ReadAloud.jsx";
-import AdVideo, { VIDEO } from "../components/AdVideo.jsx";
+import ExplainerVideo, { VIDEO } from "../components/ExplainerVideo.jsx";
 
 const TRUST = [
   { icon: Sparkles, text: "Free to use, no sign-up needed" },
@@ -162,7 +162,7 @@ export default function Home() {
             <h2 id="video-title">See how EarnAbility works</h2>
             <p>From your first free call to your first paycheck: what we do, and why it costs you nothing.</p>
           </div>
-          <div data-reveal><AdVideo /></div>
+          <div data-reveal><ExplainerVideo /></div>
         </div>
       </section>
 

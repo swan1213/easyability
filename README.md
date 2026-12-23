@@ -82,11 +82,11 @@ Colors: navy `#1B2A5E`, orange `#F39A1E` (text orange `#9A4F00`), blue `#1F6FD1`
 
 ## Promo video
 
-The ad video is `public/movies/ads.mp4` (1080p, 1:29). It appears on the home page in the "See how EarnAbility works" section, and the hero's "Watch how it works" link jumps to it.
+The ad video is `public/media/earnability-how-it-works.mp4` (1080p, 1:29). It appears on the home page in the "See how EarnAbility works" section, and the hero's "Watch how it works" link jumps to it.
 
-- Nothing downloads until someone presses play. The cover image is `public/movies/ads-poster.webp` (with a `.jpg` copy for search engines).
+- Nothing downloads until someone presses play. The cover image is `public/media/how-it-works-cover.webp` (with a `.jpg` copy for search engines).
 - When the video ends, it offers "Book a free call" and "Watch again".
-- Below the video there is a text transcript in `src/components/AdVideo.jsx` (`CHAPTERS`, with start times). **If you change the video, update the transcript too**, and the `duration` there and in the `VideoObject` data in `index.html`.
+- Below the video there is a text transcript in `src/components/ExplainerVideo.jsx` (`CHAPTERS`, with start times). **If you change the video, update the transcript too**, and the `duration` there and in the `VideoObject` data in `index.html`.
 - To use a different cover frame, replace both poster files at 1280×720.
 
 ## Accessibility features
