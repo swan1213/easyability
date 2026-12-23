@@ -111,7 +111,7 @@ export default function Home() {
             </a>
             <ul className="microcopy" aria-label="Key facts">
               <li><Check size={16} aria-hidden="true" /> Free 30-minute call</li>
-              <li><Check size={16} aria-hidden="true" /> Video, phone or text</li>
+              <li><Check size={16} aria-hidden="true" /> Video or phone</li>
               <li><Check size={16} aria-hidden="true" /> No experience needed</li>
             </ul>
             <ReadAloud />
@@ -260,7 +260,7 @@ export default function Home() {
             <span className="icon-badge tone-blue" aria-hidden="true"><CalendarCheck size={24} /></span>
             <div>
               <h3>Start with a free call</h3>
-              <p>30 minutes with an advisor, by video, phone or text. No cost, no pressure.</p>
+              <p>30 minutes with an advisor, by video or phone. No cost, no pressure.</p>
             </div>
             <Link className="btn btn-primary btn-lg" to="/book">Book a free call <ArrowRight size={18} aria-hidden="true" /></Link>
           </div>
@@ -374,7 +374,7 @@ export default function Home() {
             <img src="/images/cta-lake.webp" alt="" width="1800" height="900" loading="lazy" />
             <div className="cta-photo-content">
               <h2 id="cta-title">Ready to take the first step?</h2>
-              <p>Book a free 30-minute call with an advisor. By video, phone or text, at a time that suits you.</p>
+              <p>Book a free 30-minute call with an advisor. By video or phone, at a time that suits you.</p>
               <div className="hero-actions">
                 <Link className="btn btn-light btn-lg" to="/book">Book a free call <ArrowRight size={18} aria-hidden="true" /></Link>
                 <Link className="btn btn-ghost btn-lg" to="/get-started">Start the 5-step guide</Link>

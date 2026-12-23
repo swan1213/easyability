@@ -45,7 +45,7 @@ export default function Privacy() {
           <p>We only collect information when you choose to give it to us:</p>
           <ul>
             <li><strong>When you book a call:</strong> your name, email address, the time you choose, how you’d like to talk (for example video or phone), your phone number if we need to call you, and anything you write in the booking questions.</li>
-            <li><strong>When you email us or use our contact form:</strong> your name, your email or phone number, your message, and anything you tell us about how you like to communicate.</li>
+            <li><strong>When you call, text or email us:</strong> your name, your phone number or email address, your message, and anything you tell us about how you like to communicate.</li>
             <li><strong>During your call:</strong> notes your advisor takes about your goals and next steps, so we can help you if you come back.</li>
           </ul>
           <p>

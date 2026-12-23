@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 export default function PageCta({
   image = "cta-path",
   title = "Let’s talk about your next step.",
-  text = "Book a free 30-minute call with an advisor. By video, phone or text, at a time that suits you.",
+  text = "Book a free 30-minute call with an advisor. By video or phone, at a time that suits you.",
   primary = { to: "/book", label: "Book a free call" },
   secondary = { to: "/get-started", label: "Start the 5-step guide" },
   position = "50% 50%",

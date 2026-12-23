@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import {
-  AlertCircle, CalendarCheck, CalendarDays, CheckCircle2, Clock, Ear, MessageSquareText, Phone, ShieldCheck, Video,
+  AlertCircle, CalendarCheck, CalendarDays, CheckCircle2, Clock, Ear, Phone, ShieldCheck, Video,
 } from "lucide-react";
 import PageHeader from "../components/PageHeader.jsx";
 import CalendlyEmbed from "../components/CalendlyEmbed.jsx";
@@ -10,7 +10,6 @@ import { BOOKING_ENDPOINT, SCHEDULING_URL } from "../site.js";
 const METHODS = [
   { value: "Video call", icon: Video, hint: "Zoom or Google Meet, captions on" },
   { value: "Phone call", icon: Phone, hint: "We call you, relay welcome" },
-  { value: "Text chat", icon: MessageSquareText, hint: "Type instead of talk" },
 ];
 
 const TIMES = [
@@ -229,7 +228,7 @@ export default function Book() {
     <>
       <PageHeader crumb="Book a free call" title="Talk to an advisor, free" eyebrow="Free 30-minute call"
         image="teaching-video" alt="A smiling woman waving to someone during a video call"
-        chip={{ icon: CalendarDays, title: "1-to-1 call", text: "Video, phone or text" }}>
+        chip={{ icon: CalendarDays, title: "1-to-1 call", text: "Video or phone" }}>
         Book a free, friendly call with an EarnAbility advisor. Together we’ll find a way for you to earn that fits
         your skills, your health and your life.
       </PageHeader>

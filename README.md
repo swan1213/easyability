@@ -22,8 +22,8 @@ npm run preview  # preview the production build at http://localhost:5301
 | Pages (including Benefits & work for US and Canada) | `src/pages/*.jsx` |
 | Income paths on "Ways to earn" | `PATHWAYS` list in `src/pages/WaysToEarn.jsx` |
 | Styles, colours, high-contrast theme | `src/styles.css` |
-| Contact email, phone, text number, contact form service | `CONTACT_EMAIL`, `PHONE_NUMBER`, `TEXT_NUMBER`, `CONTACT_FORM_ENDPOINT` in `src/site.js` |
-| Contact page and form | `src/pages/Contact.jsx` (`/contact`) |
+| Contact email, phone and text number | `CONTACT_EMAIL`, `PHONE_NUMBER`, `TEXT_NUMBER` in `src/site.js` |
+| Contact page | `src/pages/Contact.jsx` (`/contact`) |
 | Privacy policy | `src/pages/Privacy.jsx` (`/privacy`): update the date at the top whenever you change it |
 | Easy Read version | `src/pages/EasyRead.jsx` (`/easy-read`) |
 | Benefits checker | `src/pages/BenefitsCheck.jsx` (`/benefits-check`): plain-language rules, no dollar amounts. Review every January |
@@ -43,7 +43,6 @@ Aims for WCAG 2.2 AA: skip link, keyboard navigation, text-size and high-contras
 
 Every page passes an automated [axe](https://github.com/dequelabs/axe-core) scan (WCAG 2.0–2.2 A/AA and best practices) at desktop and phone widths (checked December 2026). Automated tools only find part of the problems, so testing with real people is still needed.
 
-**Contact form:** messages are sent through [Formspree](https://formspree.io) (`CONTACT_FORM_ENDPOINT` in `src/site.js`) and arrive by email. The free plan allows 50 messages a month. If `CONTACT_FORM_ENDPOINT` is empty, "Send message" opens the visitor's email app instead.
 
 **Phone and text:** fill in `PHONE_NUMBER` and `TEXT_NUMBER` in `src/site.js` when you have them; they then appear on the Contact page automatically.
 

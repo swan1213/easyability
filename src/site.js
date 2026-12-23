@@ -34,7 +34,3 @@ export const CONTACT_EMAIL = "support@earnabilityfund.org";
 // site once filled in. Write them the way people should see them, e.g. "1-800-555-0123".
 export const PHONE_NUMBER = "1-619-923-4494";
 export const TEXT_NUMBER = "1-619-923-4494";
-
-// Contact form (JSON POST: name, email, phone, reply, topic, message, needs), for example a
-// Formspree form URL. Leave "" and the form opens the visitor's email app with the message filled in.
-export const CONTACT_FORM_ENDPOINT = "https://formspree.io/f/mqpbgnne";

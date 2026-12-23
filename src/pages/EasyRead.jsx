@@ -95,7 +95,7 @@ export default function EasyRead() {
             <p>Choose a day and a time.</p>
             <Link className="btn btn-primary btn-lg" to="/book">Book a free call</Link>
             <p className="er-or"><Mail size={24} aria-hidden="true" /> Or send an email to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
-            <p className="er-or"><Phone size={24} aria-hidden="true" /> Or <Link to="/contact">send us a message</Link></p>
+            <p className="er-or"><Phone size={24} aria-hidden="true" /> Or <Link to="/contact">call or text us</Link></p>
           </div>
         </section>
 

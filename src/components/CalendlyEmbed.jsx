@@ -60,7 +60,7 @@ export default function CalendlyEmbed({ url }) {
           <h2>Book your free call</h2>
           <p className="cal-meta">
             <span><Clock size={15} aria-hidden="true" /> 30 minutes</span>
-            <span><Video size={15} aria-hidden="true" /> Video, phone or text</span>
+            <span><Video size={15} aria-hidden="true" /> Video or phone</span>
             <span>with an {SITE_NAME} advisor</span>
           </p>
           <ul className="booking-points">

@@ -42,7 +42,6 @@ export default function Accessibility() {
             <h2 id="hear-h">If you are deaf or hard of hearing</h2>
             <ul>
               <li>The site has no sound you need to hear. Everything is in writing.</li>
-              <li>Your free call can be a <strong>text chat</strong> instead of talking.</li>
               <li>Video calls can have <strong>live captions</strong>.</li>
               <li>We welcome <strong>ASL interpreters</strong> and relay services (in the US, dial <strong>711</strong>; in Canada, use VRS or IP Relay).</li>
             </ul>
@@ -94,7 +93,7 @@ export default function Accessibility() {
               <span className="icon-badge tone-teal" aria-hidden="true"><MessageSquareText size={22} /></span>
               <span>
                 <strong>Tell us what you need</strong>
-                <span>Video, phone, text chat, ASL interpreter, captions, extra time or breaks.</span>
+                <span>Video or phone, ASL interpreter, captions, extra time or breaks.</span>
                 <small>Just mention it in your email or in the notes when you book.</small>
               </span>
             </div>
@@ -119,7 +118,7 @@ export default function Accessibility() {
           <p>
             If any part of this site is hard for you to use, please tell us. We take every message seriously and will
             fix what we can. Email <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Accessibility problem on the website")}`}>{CONTACT_EMAIL}</a> and
-            tell us the page and what happened, or use our <Link to="/contact">contact form</Link>. You can also{" "}
+            tell us the page and what happened, or see <Link to="/contact">other ways to reach us</Link>. You can also{" "}
             <Link to="/book">book a free call</Link> and tell us there.
           </p>
         </section>

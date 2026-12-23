@@ -116,7 +116,7 @@ export default function ExplainerVideo() {
         {ended && (
           <div className="explainer-end" role="region" aria-label="Video finished">
             <p className="explainer-end-title">Ready for your first step?</p>
-            <p className="explainer-end-sub">A free 30-minute call by video, phone or text.</p>
+            <p className="explainer-end-sub">A free 30-minute call by video or phone.</p>
             <div className="explainer-end-actions">
               <Link className="btn btn-primary btn-lg" to="/book"><CalendarCheck size={19} aria-hidden="true" /> Book a free call</Link>
               <button type="button" className="btn btn-light" onClick={play}><RotateCcw size={17} aria-hidden="true" /> Watch again</button>

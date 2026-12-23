@@ -1438,11 +1438,6 @@ html[data-contrast="high"] .crisis-box { background: #000; border-color: #fff; }
 .contact-way > span:last-child > span { overflow-wrap: anywhere; }
 .contact-relay { display: flex; gap: .6rem; align-items: flex-start; margin-top: 1.25rem; color: var(--muted); max-width: 52rem; }
 .contact-relay svg { flex: none; margin-top: .2rem; color: var(--brand); }
-.contact-form-card { max-width: 52rem; }
-.form-intro { color: var(--muted); }
-.contact-form-card .option-grid { margin-top: .25rem; }
-.contact-submit { margin-top: 1.5rem; }
-.form-privacy { margin: .9rem 0 0; font-size: .9rem; color: var(--muted); }
 .form-success h2 { margin-top: 1rem; }
 @media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
 

@@ -18,7 +18,7 @@ export const PAGE_META = {
   },
   "/book": {
     title: "Book a free call",
-    description: "Book a free 30-minute call with an EarnAbility advisor by video, phone or text. We’ll help you find work that fits your life.",
+    description: "Book a free 30-minute call with an EarnAbility advisor by video or phone. We’ll help you find work that fits your life.",
     priority: "0.9",
   },
   "/ways-to-earn": {
@@ -58,7 +58,7 @@ export const PAGE_META = {
   },
   "/contact": {
     title: "Contact us",
-    description: "Contact EarnAbility by email, message form or a free call. Relay calls, captions and ASL interpreters welcome. We reply within 1 to 2 business days.",
+    description: "Contact EarnAbility by phone, text, email or a free call. Relay calls, captions and ASL interpreters welcome. We reply within 1 to 2 business days.",
     priority: "0.6",
   },
   "/easy-read": {
