@@ -28,5 +28,13 @@ export const BOOKING_ENDPOINT = "";
 export const SCHEDULING_URL = "https://calendly.com/earnabilityfund/30min";
 
 // Email for people who can't use the booking calendar, and for accessibility feedback.
-// REPLACE this placeholder with your real address before launch.
 export const CONTACT_EMAIL = "support@earnabilityfund.org";
+
+// Optional phone and text (SMS) numbers. Leave "" until you have them: they only appear on the
+// site once filled in. Write them the way people should see them, e.g. "1-800-555-0123".
+export const PHONE_NUMBER = "1-619-923-4494";
+export const TEXT_NUMBER = "1-619-923-4494";
+
+// Contact form (JSON POST: name, email, phone, reply, topic, message, needs), for example a
+// Formspree form URL. Leave "" and the form opens the visitor's email app with the message filled in.
+export const CONTACT_FORM_ENDPOINT = "";

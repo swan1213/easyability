@@ -7,9 +7,10 @@ import { useDisplaySettings } from "../hooks/useDisplaySettings.js";
 import ReadingGuide from "./ReadingGuide.jsx";
 
 export const SIZES = [
-  { value: "normal", label: "A", name: "Normal text size" },
-  { value: "large", label: "A+", name: "Large text size" },
-  { value: "xlarge", label: "A++", name: "Extra large text size" },
+  // Names start with the visible label, so voice-control users can say "click A plus".
+  { value: "normal", label: "A", name: "A, normal text size" },
+  { value: "large", label: "A+", name: "A+, large text size" },
+  { value: "xlarge", label: "A++", name: "A++, extra large text size" },
 ];
 
 const TOGGLES = [
@@ -96,7 +97,10 @@ export default function AccessibilityPanel() {
               <button type="button" className="btn btn-secondary" onClick={reset} disabled={!changed}>
                 <RotateCcw size={16} aria-hidden="true" /> Reset all settings
               </button>
-              <Link to="/accessibility" onClick={close}>About accessibility on this site</Link>
+              <span className="a11y-links">
+                <Link to="/easy-read" onClick={close}>Easy Read version</Link>
+                <Link to="/accessibility" onClick={close}>About accessibility on this site</Link>
+              </span>
             </div>
           </div>
         </div>

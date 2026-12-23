@@ -102,13 +102,13 @@ export default function ExplainerVideo() {
             onEnded={() => { setEnded(true); setActive(-1); }}
           />
         ) : (
-          <button type="button" id="watch-video" className="explainer-poster" onClick={play}
-            aria-label={`Play the EarnAbility video, ${VIDEO.durationLabel}, with on-screen captions`}>
+          <button type="button" id="watch-video" className="explainer-poster" onClick={play}>
+            <span className="visually-hidden">Play video: How EarnAbility works,</span>
             <img src={VIDEO.poster} width="1280" height="720" loading="lazy" decoding="async" alt="" />
             <span className="explainer-play" aria-hidden="true"><Play size={34} fill="currentColor" /></span>
-            <span className="explainer-chips" aria-hidden="true">
-              <span className="explainer-chip">{VIDEO.duration}</span>
-              <span className="explainer-chip"><Captions size={15} /> Captions on screen</span>
+            <span className="explainer-chips">
+              <span className="explainer-chip"><span className="visually-hidden">length </span>{VIDEO.duration}</span>
+              <span className="explainer-chip"><Captions size={15} aria-hidden="true" /> Captions on screen</span>
             </span>
           </button>
         )}

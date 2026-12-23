@@ -51,6 +51,26 @@ export const PAGE_META = {
     description: "Trusted US and Canadian organizations for jobs, benefits and legal help, free learning, and how to spot work-from-home job scams.",
     priority: "0.6",
   },
+  "/benefits-check": {
+    title: "Will working affect my benefits?",
+    description: "Answer 3 quick questions to see, in plain language, what usually happens to SSDI, SSI, CPP-D or provincial benefits when you start working.",
+    priority: "0.8",
+  },
+  "/contact": {
+    title: "Contact us",
+    description: "Contact EarnAbility by email, message form or a free call. Relay calls, captions and ASL interpreters welcome. We reply within 1 to 2 business days.",
+    priority: "0.6",
+  },
+  "/easy-read": {
+    title: "Easy Read",
+    description: "EarnAbility in Easy Read: easy words and pictures about free help to find work for people with disabilities in the US and Canada.",
+    priority: "0.6",
+  },
+  "/privacy": {
+    title: "Privacy policy",
+    description: "How EarnAbility collects, uses and protects your personal information. We never sell your data and you can ask us to delete it at any time.",
+    priority: "0.3",
+  },
   "/accessibility": {
     title: "Accessibility",
     description: "How EarnAbility works for blind, deaf, limited-movement and cognitive disabilities, and other ways to reach us if something doesn’t work.",

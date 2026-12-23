@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Accessibility as AccessibilityIcon, Brain, Ear, Eye, Hand, Mail, MessageSquareText } from "lucide-react";
 import PageHeader from "../components/PageHeader.jsx";
 import PageCta from "../components/PageCta.jsx";
-import { CONTACT_EMAIL } from "../site.js";
+import { CONTACT_EMAIL, PHONE_NUMBER } from "../site.js";
 
 export default function Accessibility() {
   return (
@@ -68,6 +68,8 @@ export default function Accessibility() {
               <li><strong>More space between lines</strong> and an <strong>easy-to-read font</strong> (helpful for dyslexia).</li>
               <li><strong>Stop animations</strong>: turns off all movement. Nothing on the site flashes.</li>
               <li>The same menu on every page, and no pop-ups you didn’t ask for.</li>
+              <li>An <Link to="/easy-read"><strong>Easy Read</strong> version</Link> with easy words and pictures.</li>
+              <li>A <Link to="/benefits-check">benefits checker</Link> that answers one big worry in plain language.</li>
             </ul>
           </section>
         </div>
@@ -77,6 +79,7 @@ export default function Accessibility() {
           <p>
             Our booking calendar is provided by Calendly. If it doesn’t work well with your device or assistive
             technology, we’ll book the call for you.
+            {PHONE_NUMBER && <> You can also call or text us at <a href={`tel:+${PHONE_NUMBER.replace(/\D/g, "")}`}>{PHONE_NUMBER}</a>.</>}
           </p>
           <div className="contact-ways">
             <a className="card interactive contact-way" href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Please book a free call for me")}`}>
@@ -116,7 +119,8 @@ export default function Accessibility() {
           <p>
             If any part of this site is hard for you to use, please tell us. We take every message seriously and will
             fix what we can. Email <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Accessibility problem on the website")}`}>{CONTACT_EMAIL}</a> and
-            tell us the page and what happened. You can also <Link to="/book">book a free call</Link> and tell us there.
+            tell us the page and what happened, or use our <Link to="/contact">contact form</Link>. You can also{" "}
+            <Link to="/book">book a free call</Link> and tell us there.
           </p>
         </section>
       </div>

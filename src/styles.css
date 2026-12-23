@@ -470,6 +470,7 @@ html[data-contrast="high"] .site-footer { border-top: 2px solid #fff; color: #ff
 .site-footer .wordmark { font-size: 1.9rem; }
 .footer-bottom { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgba(219, 228, 255, .15); display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; font-size: .85rem; color: #9aa8d6; }
 .footer-bottom p { margin: 0; max-width: 52rem; }
+.footer-bottom a { text-decoration: underline; text-underline-offset: 3px; }
 html[data-contrast="high"] .footer-bottom { color: #fff; }
 
 /* ==========================================================
@@ -1404,3 +1405,94 @@ html[data-contrast="high"] .tx-list li.is-active { border-left-color: #ffff00; }
 .explainer-end .btn-primary { background: var(--gold); color: var(--brand-dark); box-shadow: 0 8px 20px -6px rgba(243, 154, 30, .6); }
 .explainer-end .btn-primary:hover { background: var(--gold-light); color: var(--brand-dark); }
 html[data-contrast="high"] .explainer-end .btn-primary { background: #ffff00; color: #000; box-shadow: none; }
+
+/* ===== v11: contact, privacy, Easy Read, benefits checker, crisis help ===== */
+.util-left { display: inline-flex; align-items: center; gap: 1.25rem; }
+.util-easy { display: inline-flex; align-items: center; gap: .35rem; color: #fff; font-weight: 600; text-decoration: none; }
+.util-easy:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 760px) { .util-easy { display: none; } }
+html[data-contrast="high"] .util-easy { color: #ffff00; }
+.a11y-links { display: flex; flex-direction: column; gap: .4rem; }
+
+/* Crisis help */
+.crisis-box {
+  display: flex; gap: 1.25rem; align-items: flex-start; margin-top: 3rem; padding: 1.5rem;
+  border: 1px solid #fecdd3; border-radius: var(--radius); background: #fff5f6;
+}
+.crisis-box .icon-badge { flex: none; margin: 0; }
+.crisis-box h2 { font-size: 1.3rem !important; margin: 0 0 .4rem; }
+.crisis-box ul { margin: .5rem 0 0; }
+.crisis-box li { margin-bottom: .35rem; }
+.crisis-box > div > :last-child { margin-bottom: 0; }
+.crisis-line {
+  display: flex; gap: .6rem; align-items: flex-start; max-width: none; margin: 2.25rem 0 0; padding: .9rem 1.1rem;
+  border: 1px solid rgba(255, 255, 255, .15); border-radius: var(--radius-sm); background: rgba(255, 255, 255, .05);
+}
+.crisis-line svg { flex: none; margin-top: .15rem; color: #fda4af; }
+.crisis-line a { color: #fff; font-weight: 700; text-decoration: underline; }
+html[data-contrast="high"] .crisis-box { background: #000; border-color: #fff; }
+@media (max-width: 560px) { .crisis-box { flex-direction: column; gap: .75rem; padding: 1.25rem; } }
+
+/* Contact */
+.contact-section + .contact-section { margin-top: 3rem; }
+.contact-way > span:last-child > span { overflow-wrap: anywhere; }
+.contact-relay { display: flex; gap: .6rem; align-items: flex-start; margin-top: 1.25rem; color: var(--muted); max-width: 52rem; }
+.contact-relay svg { flex: none; margin-top: .2rem; color: var(--brand); }
+.contact-form-card { max-width: 52rem; }
+.form-intro { color: var(--muted); }
+.contact-form-card .option-grid { margin-top: .25rem; }
+.contact-submit { margin-top: 1.5rem; }
+.form-privacy { margin: .9rem 0 0; font-size: .9rem; color: var(--muted); }
+.form-success h2 { margin-top: 1rem; }
+@media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
+
+/* Privacy */
+.prose-page { max-width: 52rem; }
+.prose-page .callout ul { margin: .35rem 0 0; }
+.prose-page .callout li { margin-bottom: .25rem; }
+
+/* Easy Read */
+.easy-read { padding: 2rem 0 4.5rem; font-size: 1.2rem; }
+.easy-read .container { max-width: 52rem; }
+.easy-read h1 { font-size: clamp(2rem, 5vw, 2.6rem); margin: 0 0 .5rem; }
+.easy-read h2 { font-size: 1.45rem; margin: 0 0 .5rem; }
+.easy-read p { margin: 0 0 .45rem; line-height: 1.55; }
+.er-header, .er-item { display: grid; grid-template-columns: 6rem 1fr; gap: 1.5rem; align-items: start; }
+.er-header { margin: 1.5rem 0 2.5rem; padding-bottom: 2rem; border-bottom: 2px solid var(--line); }
+.er-pic { width: 6rem; height: 6rem; border-radius: 22px; margin: 0; }
+.er-list { list-style: none; margin: 0; padding: 0; }
+.er-item { padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+.er-list > .er-item:first-child { padding-top: 0; }
+.er-cta { border-bottom: 0; }
+.er-cta .btn { margin: .75rem 0 1.25rem; font-size: 1.15rem; }
+.er-or { display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; }
+.er-or svg { color: var(--brand); flex: none; }
+.easy-read .crisis-box { font-size: 1.05rem; }
+@media (max-width: 560px) {
+  .er-header, .er-item { grid-template-columns: 4.25rem 1fr; gap: 1rem; }
+  .er-pic { width: 4.25rem; height: 4.25rem; border-radius: 16px; }
+  .er-pic svg { width: 32px; height: 32px; }
+}
+
+/* Benefits checker */
+.option-grid.two { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 640px) { .option-grid.two { grid-template-columns: 1fr; } }
+.checker { max-width: 52rem; }
+.checker .book-step { margin-bottom: 1.75rem; }
+.checker-results { max-width: 52rem; margin-top: 2.5rem; }
+.checker-results:focus { outline: none; }
+.checker-results:focus-visible { outline: 3px solid var(--gold); outline-offset: 6px; border-radius: 6px; }
+.checker-card { margin-top: 1rem; }
+.checker-card h3 { font-size: 1.2rem; margin: 0 0 .75rem; }
+.check-list { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .55rem; }
+.check-list li { display: flex; gap: .55rem; align-items: flex-start; margin: 0; }
+.check-list svg { flex: none; margin-top: .2rem; color: #15803d; }
+.checker-watch { padding: .75rem 1rem; border-radius: var(--radius-sm); background: var(--accent-soft); max-width: none; }
+.checker-link { margin: .75rem 0 0; font-size: .95rem; }
+.checker-book { margin-top: 1.5rem; }
+.checker-book h3 { margin: 0 0 .25rem; }
+.checker-more { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-top: 1.5rem; }
+.checker-promo { margin-bottom: 2rem; }
+.checker-promo .h3-like { font-size: 1.2rem !important; margin: 0 0 .25rem; }
+html[data-contrast="high"] .checker-watch { background: #000; border: 1px solid #fff; }
+html[data-contrast="high"] .check-list svg { color: #ffff00; }

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { HandCoins } from "lucide-react";
+import { ArrowRight, ClipboardCheck, HandCoins } from "lucide-react";
 import PageHeader from "../components/PageHeader.jsx";
 import PageCta from "../components/PageCta.jsx";
 
@@ -14,6 +14,15 @@ export default function Benefits() {
       <div className="container page-body">
         <div className="callout warn">
           <p><strong>Before you start work, talk to a free benefits counselor.</strong> Rules and dollar amounts change every year and depend on your situation. Always report your earnings to the agency that pays your benefits, because unreported income can lead to overpayments you have to pay back.</p>
+        </div>
+
+        <div className="book-strip checker-promo">
+          <span className="icon-badge tone-teal" aria-hidden="true"><ClipboardCheck size={24} /></span>
+          <div>
+            <h2 className="h3-like">Will working affect my benefits?</h2>
+            <p>Answer 3 quick questions and see what usually happens, in plain language.</p>
+          </div>
+          <Link className="btn btn-primary" to="/benefits-check">Check in 1 minute <ArrowRight size={18} aria-hidden="true" /></Link>
         </div>
 
         <nav className="toc" aria-labelledby="toc-title">

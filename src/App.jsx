@@ -9,6 +9,10 @@ import Tools from "./pages/Tools.jsx";
 import Resources from "./pages/Resources.jsx";
 import Book from "./pages/Book.jsx";
 import Accessibility from "./pages/Accessibility.jsx";
+import Contact from "./pages/Contact.jsx";
+import Privacy from "./pages/Privacy.jsx";
+import EasyRead from "./pages/EasyRead.jsx";
+import BenefitsCheck from "./pages/BenefitsCheck.jsx";
 import NotFound from "./pages/NotFound.jsx";
 
 export default function App() {
@@ -24,6 +28,10 @@ export default function App() {
         <Route path="resources" element={<Resources />} />
         <Route path="book" element={<Book />} />
         <Route path="accessibility" element={<Accessibility />} />
+        <Route path="contact" element={<Contact />} />
+        <Route path="privacy" element={<Privacy />} />
+        <Route path="easy-read" element={<EasyRead />} />
+        <Route path="benefits-check" element={<BenefitsCheck />} />
         <Route path="join" element={<Navigate to="/book" replace />} />
         <Route path="*" element={<NotFound />} />
       </Route>

@@ -22,18 +22,30 @@ npm run preview  # preview the production build at http://localhost:5301
 | Pages (including Benefits & work for US and Canada) | `src/pages/*.jsx` |
 | Income paths on "Ways to earn" | `PATHWAYS` list in `src/pages/WaysToEarn.jsx` |
 | Styles, colours, high-contrast theme | `src/styles.css` |
+| Contact email, phone, text number, contact form service | `CONTACT_EMAIL`, `PHONE_NUMBER`, `TEXT_NUMBER`, `CONTACT_FORM_ENDPOINT` in `src/site.js` |
+| Contact page and form | `src/pages/Contact.jsx` (`/contact`) |
+| Privacy policy | `src/pages/Privacy.jsx` (`/privacy`): update the date at the top whenever you change it |
+| Easy Read version | `src/pages/EasyRead.jsx` (`/easy-read`) |
+| Benefits checker | `src/pages/BenefitsCheck.jsx` (`/benefits-check`): plain-language rules, no dollar amounts. Review every January |
+| Crisis help (988) box and footer line | `src/components/CrisisHelp.jsx` |
 
 ## Hosting
 
 Upload the `dist/` folder to any static host. The site uses clean URLs (for example `/rights`), so the host must send every path to `index.html`:
 
 - **Netlify:** already handled by `public/_redirects`.
-- **Vercel:** add a rewrite of `/(.*)` to `/index.html`.
+- **Vercel:** already handled by `vercel.json`.
 - **GitHub Pages:** copy `dist/index.html` to `dist/404.html`, or switch `BrowserRouter` to `HashRouter` in `src/main.jsx`.
 
 ## Accessibility
 
 Aims for WCAG 2.2 AA: skip link, keyboard navigation, text-size and high-contrast controls (saved between visits), focus moved to the page heading after navigation, and reduced motion when the user asks for it. Test with a screen reader (NVDA, VoiceOver) and with people with disabilities before launch.
+
+Every page passes an automated [axe](https://github.com/dequelabs/axe-core) scan (WCAG 2.0–2.2 A/AA and best practices) at desktop and phone widths (checked December 2026). Automated tools only find part of the problems, so testing with real people is still needed.
+
+**Contact form:** with `CONTACT_FORM_ENDPOINT` empty, pressing "Send message" opens the visitor's email app with the message filled in. To receive messages directly, create a free form (for example on [Formspree](https://formspree.io)) and paste its URL into `CONTACT_FORM_ENDPOINT`.
+
+**Phone and text:** fill in `PHONE_NUMBER` and `TEXT_NUMBER` in `src/site.js` when you have them; they then appear on the Contact page automatically.
 
 ## Photo credits
 

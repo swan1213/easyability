@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
-import { ArrowRight, CalendarCheck, Contrast, MapPin, Menu, X } from "lucide-react";
+import { ArrowRight, BookOpenText, CalendarCheck, Contrast, MapPin, Menu, X } from "lucide-react";
+import CrisisHelp from "./CrisisHelp.jsx";
 import { useDisplaySettings } from "../hooks/useDisplaySettings.js";
 import AccessibilityPanel, { SIZES } from "./AccessibilityPanel.jsx";
 import { useReveal } from "../hooks/useReveal.js";
 import { Swoosh } from "./LogoMark.jsx";
-import { BOOK_LINK, CONTACT_EMAIL, NAV_LINKS, SITE_NAME, SITE_TAGLINE } from "../site.js";
+import { BOOK_LINK, CONTACT_EMAIL, PHONE_NUMBER, NAV_LINKS, SITE_NAME, SITE_TAGLINE } from "../site.js";
 
 
 export function Logo() {
@@ -21,9 +22,12 @@ export function Logo() {
 function UtilityBar() {
   const { settings, set, toggle } = useDisplaySettings();
   return (
-    <div className="util-bar">
+    <div className="util-bar" role="region" aria-label="Site tools">
       <div className="container">
-        <span className="region"><MapPin size={14} aria-hidden="true" /> Serving the United States &amp; Canada</span>
+        <span className="util-left">
+          <span className="region"><MapPin size={14} aria-hidden="true" /> Serving the United States &amp; Canada</span>
+          <Link className="util-easy" to="/easy-read"><BookOpenText size={14} aria-hidden="true" /> Easy Read</Link>
+        </span>
         <div className="util-controls" role="region" aria-label="Display settings">
           <div className="util-group" role="group" aria-label="Text size">
             <span aria-hidden="true">Text size</span>
@@ -116,6 +120,7 @@ function Footer() {
             <ul>
               <li><Link to="/rights">Your rights at work</Link></li>
               <li><Link to="/benefits">Working on benefits</Link></li>
+              <li><Link to="/benefits-check">Benefits checker</Link></li>
               <li><Link to="/resources#scams">Avoid job scams</Link></li>
             </ul>
           </nav>
@@ -123,18 +128,21 @@ function Footer() {
             <h2 id="footer-connect">Connect</h2>
             <ul>
               <li><Link to="/book">Book a free call</Link></li>
-              <li><Link to="/resources">Resources</Link></li>
+              <li><Link to="/contact">Contact us</Link></li>
+              <li><Link to="/easy-read">Easy Read</Link></li>
               <li><Link to="/accessibility">Accessibility</Link></li>
               <li><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></li>
+              {PHONE_NUMBER && <li><a href={`tel:+${PHONE_NUMBER.replace(/\D/g, "")}`}>{PHONE_NUMBER}</a></li>}
             </ul>
           </nav>
         </div>
+        <CrisisHelp compact />
         <div className="footer-bottom">
           <p>
             General information for the United States and Canada, not legal or financial advice. Rules differ by
             state and province and change over time. This site aims to meet WCAG 2.2 level AA.
           </p>
-          <p>© {new Date().getFullYear()} {SITE_NAME}</p>
+          <p>© {new Date().getFullYear()} {SITE_NAME} · <Link to="/privacy">Privacy policy</Link></p>
         </div>
       </div>
     </footer>
@@ -167,11 +175,11 @@ function MobileBookBar() {
   const { pathname } = useLocation();
   if (pathname === BOOK_LINK.to) return null;
   return (
-    <div className="mobile-book-bar">
+    <aside className="mobile-book-bar" aria-label="Book a free call">
       <Link className="btn btn-primary" to={BOOK_LINK.to}>
         <CalendarCheck size={18} aria-hidden="true" /> {BOOK_LINK.label}
       </Link>
-    </div>
+    </aside>
   );
 }
 
