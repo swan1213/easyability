@@ -14,6 +14,7 @@ export const NAV_LINKS = [
   { to: "/benefits", label: "Benefits & work" },
   { to: "/tools", label: "Tools" },
   { to: "/resources", label: "Resources" },
+  { to: "/contact", label: "Contact" },
 ];
 
 // The main goal of the site: get people to book a free call.

@@ -85,6 +85,7 @@ function Header() {
             {NAV_LINKS.map((l) => (
               <li key={l.to}><NavLink to={l.to}>{l.label}</NavLink></li>
             ))}
+            <li className="mobile-only"><NavLink to="/easy-read">Easy Read</NavLink></li>
             <li className="mobile-cta">
               <Link className="btn btn-primary" to={BOOK_LINK.to}>{BOOK_LINK.label}</Link>
             </li>

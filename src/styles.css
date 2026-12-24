@@ -168,7 +168,7 @@ html[data-font="readable"] .wordmark { font-family: "Montserrat", sans-serif; }
 .main-nav a:hover { color: var(--ink); background: var(--bg-soft); }
 .main-nav a[aria-current="page"] { color: var(--brand); background: var(--brand-soft); }
 .header-cta { margin-left: .5rem; }
-.main-nav .mobile-cta { display: none; }
+.main-nav .mobile-cta, .main-nav .mobile-only { display: none; }
 
 .nav-toggle {
   display: none; margin-left: auto; cursor: pointer;
@@ -176,13 +176,14 @@ html[data-font="readable"] .wordmark { font-family: "Montserrat", sans-serif; }
   border-radius: 10px; width: 2.9rem; height: 2.9rem; place-items: center;
 }
 
-@media (max-width: 1080px) {
+@media (max-width: 1200px) {
   .nav-toggle { display: grid; }
   .btn.header-cta { display: none; }
   .main-nav { display: none; width: 100%; margin: 0 0 1rem; }
   .main-nav.open { display: block; }
   .main-nav ul { flex-direction: column; align-items: stretch; }
   .main-nav a { padding: .85rem 1rem; font-size: 1rem; }
+  .main-nav .mobile-only { display: block; }
   .main-nav .mobile-cta { display: block; margin-top: .75rem; }
   .main-nav .mobile-cta .btn { width: 100%; color: var(--on-brand); background: var(--brand); }
 }
@@ -1410,7 +1411,6 @@ html[data-contrast="high"] .explainer-end .btn-primary { background: #ffff00; co
 .util-left { display: inline-flex; align-items: center; gap: 1.25rem; }
 .util-easy { display: inline-flex; align-items: center; gap: .35rem; color: #fff; font-weight: 600; text-decoration: none; }
 .util-easy:hover { text-decoration: underline; text-underline-offset: 3px; }
-@media (max-width: 760px) { .util-easy { display: none; } }
 html[data-contrast="high"] .util-easy { color: #ffff00; }
 .a11y-links { display: flex; flex-direction: column; gap: .4rem; }
 
